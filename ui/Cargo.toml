@@ -12,11 +12,11 @@ tui-big-text = { version = "0.8.10", default-features = false }
 
 [build-dependencies]
 image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
-qrcode = { version = "0.14.1", default-features = false }
+qrcode = { version = "0.15.0", default-features = false }
 serde = { version = "1", features = ["derive"] }
-toml = "0.9"
+toml = "1.2"
 
 [dev-dependencies]
 critical-section = { version = "1.2", features = ["std"] }
 mousefood = { version = "0.5.3", default-features = false, features = ["fonts"] }
-png = "0.17"
+png = "0.18"
