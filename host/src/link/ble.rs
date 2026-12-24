@@ -22,7 +22,7 @@ use color_eyre::{
     eyre::{OptionExt, bail, eyre},
 };
 use futures::{Stream, StreamExt};
-use hmac::{Hmac, Mac};
+use hmac::{Hmac, KeyInit, Mac};
 use sha2::Sha256;
 use uuid::{Uuid, uuid};
 
