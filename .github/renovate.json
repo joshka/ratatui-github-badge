@@ -1,0 +1,27 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>joshka/renovate-config"],
+  "constraints": {
+    "ghActionsLock": "v0.5.1"
+  },
+  "packageRules": [
+    {
+      "description": "Wait for an embassy-rp release that supports embassy-usb-driver 0.3",
+      "matchPackageNames": ["embassy-usb", "embassy-sync"],
+      "matchUpdateTypes": ["major", "minor"],
+      "enabled": false
+    },
+    {
+      "description": "Wait for a cyw43 release that uses the same bt-hci as trouble-host",
+      "matchPackageNames": ["trouble-host"],
+      "matchUpdateTypes": ["major", "minor"],
+      "enabled": false
+    },
+    {
+      "description": "Wait for an embedded-tls release on the newer RustCrypto and rand_core crates",
+      "matchPackageNames": ["rand_core", "hmac", "sha2"],
+      "matchUpdateTypes": ["major", "minor"],
+      "enabled": false
+    }
+  ]
+}
